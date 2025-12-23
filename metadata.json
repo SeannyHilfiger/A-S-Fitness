@@ -1,0 +1,7 @@
+{
+  "name": "A&S Fitness - Personalized Workout & Nutrition",
+  "description": "A comprehensive fitness companion that tailors workouts and nutrition based on your body metrics, goals, and daily activity. Features AI-powered food recognition, barcode scanning, and a virtual coach.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
